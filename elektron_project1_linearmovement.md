@@ -1,2 +1,2 @@
-Badanie błędu dla każdego z powyższych pomiarów odometrii powinno być przeprowadzone w trzech etapach:
-Ruch w przód i w tył,
+## Measuring of odometry error for linear movement
+Robot is moving around a forward and backward a line
