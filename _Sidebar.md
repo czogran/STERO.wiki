@@ -1,4 +1,4 @@
-# **[STERO]()**
+# **[STERO](https://github.com/czogran/STERO/wiki/STERO)**
 * # ELEKTRON
     * ## DOCS
     * ## EXCERCISE 1
