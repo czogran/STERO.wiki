@@ -21,9 +21,6 @@ Robot is moving around a forward and backward a line
 
 ### error with lasers
 
-# tune_controller
-## callibration of tune controller
-ω =(vl − vp)/d
 
 ## without laser
    
