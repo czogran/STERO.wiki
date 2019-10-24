@@ -37,21 +37,31 @@ Robot is making a swuare in left direction
 ## without laser
 
 ### x axis
+![con square left x no laser](https://github.com/czogran/STERO/blob/master/docs/pro1_charts/contr2_square_left/conSquareLeftX.png)
 
 ### y axis
+![con square left y no laser](https://github.com/czogran/STERO/blob/master/docs/pro1_charts/contr2_square_left/conSquareLeftY.png)
 
 ### theta
+![con square left theta no laser](https://github.com/czogran/STERO/blob/master/docs/pro1_charts/contr2_square_left/conSquareLeftTHETA.png)
 
-### error
+### odom error
+![con square left odom error no laser ](https://github.com/czogran/STERO/blob/master/docs/pro1_charts/contr2_square_left/conSquareLeftERROR.png)
 
 ## with laser
 
 ### x axis
+![con square left x laser](https://github.com/czogran/STERO/blob/master/docs/pro1_charts/contr2_square_left/conSquareLeftBagLaserX.png)
 
 ### y axis
+![con square left y laser](https://github.com/czogran/STERO/blob/master/docs/pro1_charts/contr2_square_left/conSquareLeftBagLaserY.png)
+
 
 ### theta
+![con square left laser theta](https://github.com/czogran/STERO/blob/master/docs/pro1_charts/contr2_square_left/conSquareLeftBagLaserTheta.png)
 
 ### error with laser
+![con square left laser error](https://github.com/czogran/STERO/blob/master/docs/pro1_charts/contr2_square_left/conSquareLeftBagLaserERRORLaser.png)
 
-### error without laser
+### error without laser-odom error
+![con square left laser odom error](https://github.com/czogran/STERO/blob/master/docs/pro1_charts/contr2_square_left/conSquareLeftBagLaserERROROdom.png)
