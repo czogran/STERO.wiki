@@ -1,4 +1,4 @@
-## Measuring of odometry error for square test
+# Measuring of odometry error for square test
 Robot is moving around a square.
 
 # diff drive controller
