@@ -27,7 +27,7 @@ when it is accomplished with succes it goes back to `move_beginner`.
 
 
 
-def forward(data):
+   `def forward(data):
     global distance
     global distance_moved
     global previous_position
@@ -36,7 +36,7 @@ def forward(data):
     global angle_moved
     global vel_msg
     
-    
+    `
     current_position=data.pose.pose.position
     diff_x=current_position.x-previous_position.x
     diff_y=current_position.y-previous_position.y
