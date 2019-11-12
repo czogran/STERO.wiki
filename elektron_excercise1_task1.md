@@ -1,6 +1,8 @@
 ## TASK DESCRIPTION
 Linear interpolation of points using ONLY fixed velocities.
 A movement is inicialized in point (0,0,0) [x,y,theta] and next control points are counted realing on (assumtion) that previous movement action was perfectly executed.
+
+## ALGHORITHM DESCRIPTION
 A robot is counting time which he needs to overcome a distance and next setup approperiate engine setup, goes sleep for this time and after wake up it stops a robot.
 <br/>It makes an error conected with that robot isn't starting in enened time and also needs some time for stopping.
 <br/>Example of setting up forward movement.
