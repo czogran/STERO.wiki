@@ -37,33 +37,3 @@ Robot is moving around it's own axis.
 
 
 # tune controller
-## without laser
-
-### x axis
-![con turn left x no laser](https://github.com/czogran/STERO/blob/master/docs/pro1_charts/contr2_turn_left/conTurnLeftX.png)
-
-### y axis
-![con turn left y no laser](https://github.com/czogran/STERO/blob/master/docs/pro1_charts/contr2_turn_left/conTurnLeftY.png)
-
-### theta
-![con turn left theta no laser ](https://github.com/czogran/STERO/blob/master/docs/pro1_charts/contr2_turn_left/conTurnLeftTHETA.png)
-
-### odom error
-![con turn left odom error no laser](https://github.com/czogran/STERO/blob/master/docs/pro1_charts/contr2_turn_left/conTurnLeftERROR.png)
-
-## with laser
-
-### x axis
-![con trun left x laser](https://github.com/czogran/STERO/blob/master/docs/pro1_charts/contr2_turn_left/conTurnLeftLaserLaserX.png)
-
-### y axis
-![con turn left y laser](https://github.com/czogran/STERO/blob/master/docs/pro1_charts/contr2_turn_left/conTurnLeftLaserLaserY.png)
-
-### theta
-![con turn left theta laser ](https://github.com/czogran/STERO/blob/master/docs/pro1_charts/contr2_turn_left/conTurnLeftLaserLaserTheta.png)
-
-### error with laser
-![con turn left laser error](https://github.com/czogran/STERO/blob/master/docs/pro1_charts/contr2_turn_left/conTurnLeftLaserLaserERRORLaser.png)
-
-### error without laser-odom error
-![con turn lefr odom laser error](https://github.com/czogran/STERO/blob/master/docs/pro1_charts/contr2_turn_left/conTurnLeftLaserLaserERROROdom.png)
