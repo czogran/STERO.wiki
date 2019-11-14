@@ -4,14 +4,14 @@ A movement is inicialized in point (0,0,0) [x,y,theta] and next control points a
 
 ## ALGHORITHM DESCRIPTION
 </br>A script is working in this way:
-It releasing a Pat given on `chatter` Topic with ROS path message (user sends this message on this topic).
-A whole ideo of controlling robot goes about switching between ROS subscribers.
+It releasing a path given on `chatter` topic with ROS path message (user sends this message on this topic).
+A whole idea of controlling robot goes about switching between ROS subscribers.
 It means that it unregisters from one and starts listen for another one
 on the same topic but with different callback function.
-I each call back function is in charge of different phase of movement.
+Each callback function is in charge of a different phase of movement.
 </br>There are three separate phases of movement:
 * In first it turns in dirrection of a given point. 
-(points are given in relative way- 1 , 1 , 0 it means that it moves one unit in x axis and on on y axis)
+(points are given in relative way[- 1 , 1 , 0] it means that it moves one unit in x axis and on on y axis)
 * In second phase it goes to this point
 * And in third it turns a given angle
 
@@ -20,8 +20,8 @@ I each call back function is in charge of different phase of movement.
 * Which starts listner for `beginning turn` (`turn function` is a callback)
 * When turn ends it calls `forward` function
 * Which goes to `last_turn`
-* After turning to given position there is a try to get new pose from path
-when it is accomplished with succes it goes back to `move_beginner`.
+* After turning to given position there is a try to get new pose from path.
+When it is accomplished with succes it goes back to `move_beginner`.
 
 </br> Example of forward function:
 </br>
