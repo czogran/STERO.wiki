@@ -1,4 +1,4 @@
-# Measuring of odometry error for turning aorund
+# Measuring of odometry error for turning around
 Robot is moving around it's own axis.
 
 
