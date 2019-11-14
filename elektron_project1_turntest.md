@@ -5,6 +5,9 @@ Robot is moving around it's own axis.
 # diff drive controller
 ## without laser
 
+### path
+![turn no laser](https://github.com/czogran/STERO/blob/master/docs/pro1_charts/turn_left_no_laser.png)
+
 ### x axis
 ![diff turn left x no laser](https://github.com/czogran/STERO/blob/master/docs/pro1_charts/contr1_turn_left/turnLeftX.png)
 
