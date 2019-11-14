@@ -26,35 +26,3 @@ Robot is moving around a forward and backward a line
 ### without laser
    ![only odom errors](https://github.com/czogran/STERO/blob/master/docs/pro1_charts/contr1_line_back_and_comeback/lineLaserERROROdom.png)
 
-# tune controller
-## without laser
-
-### x axis
-![con line x no laser](https://github.com/czogran/STERO/blob/master/docs/pro1_charts/contr2_line_back_and_comeback/conLineX.png)
-
-### y axis
-![con line y no laser](https://github.com/czogran/STERO/blob/master/docs/pro1_charts/contr2_line_back_and_comeback/conLineY.png)
-
-### theta
-![con line theta no laser](https://github.com/czogran/STERO/blob/master/docs/pro1_charts/contr2_line_back_and_comeback/conLineTHETA.png)
-
-### odom error
-![con line odom error no laser](https://github.com/czogran/STERO/blob/master/docs/pro1_charts/contr2_line_back_and_comeback/conLineERROR.png)
-
-
-## with laser
-
-### x axis
-![con line x laser](https://github.com/czogran/STERO/blob/master/docs/pro1_charts/contr2_line_back_and_comeback/conLineLaserBagLaserX.png)
-
-### y axis
-![con line y laser](https://github.com/czogran/STERO/blob/master/docs/pro1_charts/contr2_line_back_and_comeback/conLineLaserBagLaserY.png)
-
-### theta
-![con line theta laser](https://github.com/czogran/STERO/blob/master/docs/pro1_charts/contr2_line_back_and_comeback/conLineLaserBagLaserTheta.png)
-
-### error with laser
-![con line laser error](https://github.com/czogran/STERO/blob/master/docs/pro1_charts/contr2_line_back_and_comeback/conLineLaserBagLaserERRORLaser.png)
-
-### error without laser-odom error
-![con line laser odom error](https://github.com/czogran/STERO/blob/master/docs/pro1_charts/contr2_line_back_and_comeback/conLineLaserBagLaserERROROdom.png)
