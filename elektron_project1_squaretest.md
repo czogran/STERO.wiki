@@ -1,7 +1,7 @@
 # Measuring of odometry error for square test
 Robot is moving around a square.
 Robot is making a swuare in left direction
-# diff drive controller
+#SQUARE: diff drive controller
 ## without laser
 
 ### x axis
