@@ -38,7 +38,8 @@ Przejdź do katalogu ~/stero i zbuduj workspace:
    catkin build
 ```
 ### START PROJECT:
-```mkdir -p ws_mobile/src
+```
+mkdir -p ws_mobile/src
 cd ws_mobile/src
 git clone <repozytorium>
 cd ..
@@ -47,4 +48,5 @@ catkin init
 catkin config
 catkin build
 source devel/setup.bash
-roslaunch stero_mobile_init elektron_world.launch```
+roslaunch stero_mobile_init elektron_world.launch
+```
